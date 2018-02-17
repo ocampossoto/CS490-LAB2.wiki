@@ -1,11 +1,5 @@
-# Lab 2 tasks
-1. News APP using BBC NEWS API 
+Part 1: News App(using API)
+For the News APP I created a form using html and added search options. One for topics and one for sources and a search button. Once the user clicks the button the search function goes through and checks which things were filled out. Then it gets the data and sends it to the API for the results. After receiving the results, the articles are extracted and saved to an array. Then the add_to _page function gets the headline, image, and publishing the date for each article. Then it displays it in its own box along with avoiding any errors such as no images.
 
-For the News APP I created a form using html and added to search options. One for topics and one for sources. 
-Once the user clicks the button the search function goes through and checks which things were filled out. 
-Then it gets the data and sends it to the API for the results. After receiving the results the headline, image, and publishing the date. This is then displayed in it's own box along with avoiding any errors such as no images. 
-
-
-2. Tick Tack Toe game
-
-For the Tick Tack Game the board is created on the page along with a grid representing the board. The game starts of with player 1 move. Once the user clicks on the tile the tile will run the do function to flip the tile and check for the user possibility of a win. If the user didn't win and there was no draw the move goes to player 2. 
+Part 2: Develop Tic-Tac-Toe game with Angular JS
+For the Tick Tack Game the board is created on the html page along with a grid representing the board. The game starts off with player 1 move. Once the user clicks on the tile the tile will run the “do” function where the tile is flipped. Followed by checking for the user possibility of a win by checking the possibility of a win going in the all possible directions of a win. If the user didn't win then we check if the board is completely flipped if so there is a draw. If there was no draw the move goes to player 2 alternating back and forth between the two players until someone wins or the game ends in a draw. Displaying the winners or a draw and a button to refresh the page for a new game. 
